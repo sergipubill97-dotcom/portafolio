@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sergi Pubill — Director Creativo Audiovisual</title>
+  <meta name="description" content="Sergi Pubill. Director creativo y productor audiovisual. Campañas publicitarias, contenido de marca, podcasts, documentales y redes sociales." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,500;12..96,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <a href="#hero" class="nav-logo">SERGI PUBILL</a>
+    <button class="nav-menu-btn" id="menuBtn" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#work" data-close>Work</a></li>
+      <li><a href="#podcasts" data-close>Podcast</a></li>
+      <li><a href="#about" data-close>About</a></li>
+      <li><a href="#services" data-close>Services</a></li>
+      <li><a href="#contact" data-close>Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO — loads immediately -->
+  <section id="hero">
+    <div class="hero-bg">
+      <video id="heroVideo" autoplay muted loop playsinline preload="auto">
+        <source src="best shots.mp4#t=25.5" type="video/mp4" />
+      </video>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Director Creativo · Productor Audiovisual</p>
+      <a href="#work" class="hero-cta reveal">Ver trabajo <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- REEL STRIP — lazy -->
+  <section id="reel-strip">
+    <div class="reel-track">
+      <video class="lazy-video" muted loop playsinline preload="none">
+        <source data-src="Emocional.mp4" type="video/mp4" />
+      </video>
+      <video class="lazy-video" muted loop playsinline preload="none">
+        <source data-src="DAVID VILLA  AF.mp4" type="video/mp4" />
+      </video>
+      <video class="lazy-video" muted loop playsinline preload="none">
+        <source data-src="Short Ter Stegen (horizontal).mp4" type="video/mp4" />
+      </video>
+      <video class="lazy-video" muted loop playsinline preload="none">
+        <source data-src="campaña tosa.mp4" type="video/mp4" />
+      </video>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="about" class="section-about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-label reveal">
+          <span class="label-tag">About</span>
+        </div>
+        <div class="about-text">
+          <h2 class="about-heading reveal">
+            Ayudo a las marcas a convertir ideas en <em>contenido que funciona.</em>
+          </h2>
+          <p class="about-body reveal">
+            Desde campañas publicitarias y producciones de alto nivel hasta sistemas de contenido continuo para redes sociales, diseño y ejecuto procesos capaces de mantener la calidad visual, la coherencia de marca y la eficiencia de producción a escala.
+          </p>
+          <p class="about-body reveal">
+            Combino dirección creativa, producción, tecnología e inteligencia artificial para crear contenido adaptado a cada objetivo, manteniendo siempre el mismo estándar de exigencia en cada fase del proceso.
+          </p>
+          <p class="about-signoff reveal">Del brief al píxel final.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK — FEATURED -->
+  <section id="work" class="section-work">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="label-tag">Selected Work</span>
+      </div>
+    </div>
+
+    <!-- Project 1 — fullscreen immersive, lazy -->
+    <div class="project-immersive reveal" data-index="01">
+      <video class="project-bg-video lazy-video" muted loop playsinline preload="none">
+        <source data-src="Manifiesto Marc AFFFFFFFFFFFF 4k.mp4" type="video/mp4" />
+      </video>
+      <div class="project-immersive-overlay"></div>
+      <div class="project-immersive-content">
+        <span class="project-num">01</span>
+        <p class="project-desc">Dirección creativa · Producción · Post-producción</p>
+        <button class="project-play-btn" data-type="vimeo" data-id="1133909186" aria-label="Reproducir proyecto">
+          <svg viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg>
+          <span>Ver proyecto</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Project 2, lazy -->
+    <div class="project-immersive reveal" data-index="02">
+      <video class="project-bg-video lazy-video" muted loop playsinline preload="none">
+        <source data-src="Relacion Productores AFinal.mp4" type="video/mp4" />
+      </video>
+      <div class="project-immersive-overlay"></div>
+      <div class="project-immersive-content">
+        <span class="project-num">02</span>
+        <p class="project-desc">Producción · Documental · Contenido de marca</p>
+        <button class="project-play-btn" data-type="local" data-src="Relacion Productores AFinal.mp4" aria-label="Reproducir proyecto">
+          <svg viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg>
+          <span>Ver proyecto</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Projects grid -->
+    <div class="container">
+      <div class="projects-grid">
+
+        <div class="project-card reveal" data-type="vimeo" data-id="881146166">
+          <div class="project-card-thumb">
+            <div class="project-card-video-wrap">
+              <video class="lazy-video" muted loop playsinline preload="none">
+                <source data-src="DAVID VILLA  AF.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="project-card-overlay">
+              <svg class="play-icon" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg>
+            </div>
+          </div>
+          <div class="project-card-info">
+            <span class="project-num">03</span>
+            <div>
+              <h3>David Villa</h3>
+              <p>Campaña · Entrevista · Deporte</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-type="youtube" data-id="XaLEcAhlI44">
+          <div class="project-card-thumb">
+            <div class="project-card-video-wrap">
+              <video class="lazy-video" muted loop playsinline preload="none">
+                <source data-src="Short Ter Stegen (horizontal).mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="project-card-overlay">
+              <svg class="play-icon" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg>
+            </div>
+          </div>
+          <div class="project-card-info">
+            <span class="project-num">04</span>
+            <div>
+              <h3>Ter Stegen</h3>
+              <p>Producción · Deporte · Editorial</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-type="local" data-src="Emocional.mp4">
+          <div class="project-card-thumb">
+            <div class="project-card-video-wrap">
+              <video class="lazy-video" muted loop playsinline preload="none">
+                <source data-src="Emocional.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="project-card-overlay">
+              <svg class="play-icon" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg>
+            </div>
+          </div>
+          <div class="project-card-info">
+            <span class="project-num">05</span>
+            <div>
+              <h3>Emocional</h3>
+              <p>Dirección · Narrativa visual</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-type="vimeo" data-id="1199165450">
+          <div class="project-card-thumb">
+            <div class="project-card-video-wrap">
+              <img class="card-img" loading="lazy" src="https://i.vimeocdn.com/video/2165937816-ea76b86a80c914c9526bfc3fd8c389d120fe7d2b6e36c60f995d65d4cde6ac25-d_1280x720" alt="Un espresso italiano moderno" />
+            </div>
+            <div class="project-card-overlay">
+              <svg class="play-icon" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg>
+            </div>
+          </div>
+          <div class="project-card-info">
+            <span class="project-num">06</span>
+            <div>
+              <h3>Espresso Italiano</h3>
+              <p>Branded content · Producto</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-type="local" data-src="pepita-atlantic.mp4">
+          <div class="project-card-thumb">
+            <div class="project-card-video-wrap">
+              <img class="card-img" loading="lazy" src="p-pepita.jpg" alt="Entrevista Pepita — Groupe Atlantic" />
+            </div>
+            <div class="project-card-overlay">
+              <svg class="play-icon" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg>
+            </div>
+          </div>
+          <div class="project-card-info">
+            <span class="project-num">07</span>
+            <div>
+              <h3>Pepita · Groupe Atlantic</h3>
+              <p>Responsabilidad social corporativa</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-type="vimeo" data-id="794810650">
+          <div class="project-card-thumb">
+            <div class="project-card-video-wrap">
+              <img class="card-img" loading="lazy" src="https://i.vimeocdn.com/video/1720213376-93e1cbaaf04fa9649c0b2f4f89899fbea132a74348a8da5ba1b59ef7505bc0e1-d_1280x720" alt="EroSpain — Commercial" />
+            </div>
+            <div class="project-card-overlay">
+              <svg class="play-icon" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg>
+            </div>
+          </div>
+          <div class="project-card-info">
+            <span class="project-num">08</span>
+            <div>
+              <h3>EroSpain</h3>
+              <p>Spot comercial · Publicidad</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-type="vimeo" data-id="794817423">
+          <div class="project-card-thumb">
+            <div class="project-card-video-wrap">
+              <img class="card-img" loading="lazy" src="https://i.vimeocdn.com/video/1722827474-e4272503030ac4954e9fa15c10d12692ed5549b80e99ee853be21265d5c4587e-d_1280x720" alt="FML lives in me — Fashion Film" />
+            </div>
+            <div class="project-card-overlay">
+              <svg class="play-icon" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg>
+            </div>
+          </div>
+          <div class="project-card-info">
+            <span class="project-num">09</span>
+            <div>
+              <h3>Fashion Film</h3>
+              <p>Moda · Dirección · Estética</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PODCASTS -->
+  <section id="podcasts" class="section-podcasts">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="label-tag">Podcast · Multicámara</span>
+        <p class="section-lead">Producción y realización multicámara de podcasts y entrevistas en profundidad — como en <em>Café de Finca</em>.</p>
+      </div>
+      <div class="podcasts-grid">
+
+        <article class="podcast-card reveal" data-type="youtube" data-id="Wx5NoOplGe8">
+          <div class="podcast-thumb">
+            <img loading="lazy" src="https://i.ytimg.com/vi/Wx5NoOplGe8/maxresdefault.jpg" alt="Marc-André ter Stegen en Café de Finca" />
+            <div class="podcast-thumb-overlay">
+              <svg class="play-icon" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg>
+            </div>
+          </div>
+          <div class="podcast-meta">
+            <h3>Marc-André ter Stegen</h3>
+            <p>&ldquo;Ahora me van a conocer de verdad&rdquo;</p>
+          </div>
+        </article>
+
+        <article class="podcast-card reveal" data-type="youtube" data-id="rLoSr3xzWXA">
+          <div class="podcast-thumb">
+            <img loading="lazy" src="https://i.ytimg.com/vi/rLoSr3xzWXA/maxresdefault.jpg" alt="Pau Gasol en Café de Finca" />
+            <div class="podcast-thumb-overlay">
+              <svg class="play-icon" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg>
+            </div>
+          </div>
+          <div class="podcast-meta">
+            <h3>Pau Gasol</h3>
+            <p>&ldquo;Yo he venido aquí a jugar&rdquo;</p>
+          </div>
+        </article>
+
+        <article class="podcast-card reveal" data-type="youtube" data-id="BUjxJebI1Vc">
+          <div class="podcast-thumb">
+            <img loading="lazy" src="https://i.ytimg.com/vi/BUjxJebI1Vc/maxresdefault.jpg" alt="Marc Gasol en Café de Finca" />
+            <div class="podcast-thumb-overlay">
+              <svg class="play-icon" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg>
+            </div>
+          </div>
+          <div class="podcast-meta">
+            <h3>Marc Gasol</h3>
+            <p>&ldquo;No sé jugar al baloncesto para pasármelo bien&rdquo;</p>
+          </div>
+        </article>
+
+        <article class="podcast-card reveal" data-type="youtube" data-id="f3EdaK63CV0">
+          <div class="podcast-thumb">
+            <img loading="lazy" src="https://i.ytimg.com/vi/f3EdaK63CV0/maxresdefault.jpg" alt="Nico Abad en Café de Finca" />
+            <div class="podcast-thumb-overlay">
+              <svg class="play-icon" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg>
+            </div>
+          </div>
+          <div class="podcast-meta">
+            <h3>Nico Abad</h3>
+            <p>&ldquo;Alguien se colgó una medalla por mi despido&rdquo;</p>
+          </div>
+        </article>
+
+        <article class="podcast-card reveal" data-type="youtube" data-id="YDet_rkp9hU">
+          <div class="podcast-thumb">
+            <img loading="lazy" src="https://i.ytimg.com/vi/YDet_rkp9hU/maxresdefault.jpg" alt="Christine GZ en Café de Finca" />
+            <div class="podcast-thumb-overlay">
+              <svg class="play-icon" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg>
+            </div>
+          </div>
+          <div class="podcast-meta">
+            <h3>Christine GZ</h3>
+            <p>&ldquo;Estuve tres veces en prisión&rdquo;</p>
+          </div>
+        </article>
+
+        <article class="podcast-card reveal" data-type="youtube" data-id="vR1QR4wT4rQ">
+          <div class="podcast-thumb">
+            <img loading="lazy" src="https://i.ytimg.com/vi/vR1QR4wT4rQ/maxresdefault.jpg" alt="Francesc Miralles en Café de Finca" />
+            <div class="podcast-thumb-overlay">
+              <svg class="play-icon" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg>
+            </div>
+          </div>
+          <div class="podcast-meta">
+            <h3>Francesc Miralles</h3>
+            <p>Autor del bestseller <em>Ikigai</em></p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section-services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="label-tag">Capabilities</span>
+      </div>
+      <div class="services-grid">
+        <div class="service-item reveal">
+          <div class="service-num">01</div>
+          <h3>Campañas publicitarias</h3>
+          <p>Producción integral de campañas de marca — desde el concepto creativo hasta la entrega en todos los formatos necesarios.</p>
+        </div>
+        <div class="service-item reveal">
+          <div class="service-num">02</div>
+          <h3>Contenido para redes sociales</h3>
+          <p>Sistemas de contenido multiplataforma diseñados para mantener la coherencia estética y la relevancia estratégica de tu marca.</p>
+        </div>
+        <div class="service-item reveal">
+          <div class="service-num">03</div>
+          <h3>Podcasts y entrevistas</h3>
+          <p>Producción multicámara con dirección de iluminación, sonido profesional y post-producción orientada a cada plataforma.</p>
+        </div>
+        <div class="service-item reveal">
+          <div class="service-num">04</div>
+          <h3>Documentales y vlogs</h3>
+          <p>Narrativa audiovisual de largo formato que construye identidad de marca con profundidad y coherencia.</p>
+        </div>
+        <div class="service-item reveal">
+          <div class="service-num">05</div>
+          <h3>Fotografía y vídeo de producto</h3>
+          <p>Contenido visual para e-commerce, webs y materiales de venta con dirección de arte y control total del resultado.</p>
+        </div>
+        <div class="service-item reveal">
+          <div class="service-num">06</div>
+          <h3>Formación y corporativo</h3>
+          <p>Vídeos de formación interna y externa, material corporativo y contenido para presentaciones de alto nivel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VERTICAL 9:16 -->
+  <section id="verticals" class="section-vertical">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="label-tag">Formato vertical · 9:16</span>
+        <p class="section-lead">Contenido pensado y grabado en vertical con el mismo nivel de producción que una gran campaña. Listo para Reels, TikTok y Shorts.</p>
+      </div>
+    </div>
+    <div class="verticals-track reveal">
+
+      <div class="vertical-card" data-type="local" data-src="v-reel.mp4" data-portrait="1">
+        <img class="vertical-poster" loading="lazy" src="p-reel.jpg" alt="Reel vertical — café" />
+        <div class="vertical-frame-overlay"><svg class="play-icon" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg></div>
+      </div>
+
+      <div class="vertical-card" data-type="local" data-src="v-caproig.mp4" data-portrait="1">
+        <img class="vertical-poster" loading="lazy" src="p-caproig.jpg" alt="Caproig — vertical" />
+        <div class="vertical-frame-overlay"><svg class="play-icon" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg></div>
+      </div>
+
+      <div class="vertical-card" data-type="local" data-src="v-ciclare.mp4" data-portrait="1">
+        <img class="vertical-poster" loading="lazy" src="p-ciclare.jpg" alt="Ciclare x Café de Finca — vertical" />
+        <div class="vertical-frame-overlay"><svg class="play-icon" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg></div>
+      </div>
+
+      <div class="vertical-card" data-type="local" data-src="v-on.mp4" data-portrait="1">
+        <img class="vertical-poster" loading="lazy" src="p-on.jpg" alt="ON x Café de Finca — vertical" />
+        <div class="vertical-frame-overlay"><svg class="play-icon" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg></div>
+      </div>
+
+      <div class="vertical-card" data-type="local" data-src="v-coffee.mp4" data-portrait="1">
+        <img class="vertical-poster" loading="lazy" src="p-coffee.jpg" alt="Coffee Party — vertical" />
+        <div class="vertical-frame-overlay"><svg class="play-icon" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg></div>
+      </div>
+
+      <div class="vertical-card" data-type="local" data-src="v-badlands.mp4" data-portrait="1">
+        <img class="vertical-poster" loading="lazy" src="p-badlands.jpg" alt="Badlands Reel — vertical" />
+        <div class="vertical-frame-overlay"><svg class="play-icon" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg></div>
+      </div>
+
+      <div class="vertical-card" data-type="local" data-src="v-teaser.mp4" data-portrait="1">
+        <img class="vertical-poster" loading="lazy" src="p-teaser.jpg" alt="Teaser — vertical" />
+        <div class="vertical-frame-overlay"><svg class="play-icon" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg></div>
+      </div>
+
+      <div class="vertical-card" data-type="vimeo" data-id="798358934" data-portrait="1">
+        <img class="vertical-poster" loading="lazy" src="https://i.vimeocdn.com/video/1609624262-5f7dd62d423b6b468af1d1c2efa29da6eee443d3ba325ade090ba9783036728a-d_720x1280" alt="Mamba Campaign — vertical" />
+        <div class="vertical-frame-overlay"><svg class="play-icon" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="29" stroke="white" stroke-width="1.5"/><path d="M24 20l16 10-16 10V20z" fill="white"/></svg></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CLIENTS -->
+  <section id="clients" class="section-clients">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="label-tag">Clientes</span>
+      </div>
+      <div class="clients-grid reveal">
+        <div class="client-logo"><span>Groupe Atlantic</span></div>
+        <div class="client-logo"><span>Café de Finca</span></div>
+        <div class="client-logo"><span>Ciclare</span></div>
+        <div class="client-logo"><span>ON</span></div>
+        <div class="client-logo"><span>Caproig</span></div>
+        <div class="client-logo"><span>Coffee Party</span></div>
+        <div class="client-logo"><span>Badlands</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section-contact">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="contact-text reveal">
+          <span class="label-tag">Contact</span>
+          <p>Cuéntame qué tienes en mente. Respondo en menos de 24 horas.</p>
+        </div>
+        <div class="contact-links reveal">
+          <a href="mailto:sergipubill97@gmail.com" class="contact-link">
+            <span class="contact-link-label">Email</span>
+            <span class="contact-link-val">sergipubill97@gmail.com <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+          <a href="https://www.instagram.com/pubill__" target="_blank" rel="noopener" class="contact-link">
+            <span class="contact-link-label">Instagram</span>
+            <span class="contact-link-val">@pubill__ <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-logo">SERGI PUBILL</span>
+      <span class="footer-copy">&copy; 2025 &middot; Director Creativo Audiovisual</span>
+    </div>
+  </footer>
+
+  <!-- MODAL PLAYER -->
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-label="Reproductor de vídeo">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Cerrar">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+      <div class="modal-player" id="modalPlayer"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
