@@ -1,5 +1,9 @@
 'use strict';
 
+// Always open the page at the top (stop the browser from restoring scroll)
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+window.scrollTo(0, 0);
+
 // ===== CUSTOM CURSOR =====
 function initCursor() {
   if (window.matchMedia('(pointer: coarse)').matches) return;
@@ -252,6 +256,7 @@ function initHeroEntrance() {
 
 // ===== INIT =====
 document.addEventListener('DOMContentLoaded', () => {
+  window.scrollTo(0, 0);
   initCursor();
   initNav();
   initReveal();
@@ -261,3 +266,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initParallax();
   initHeroEntrance();
 });
+
+// Also force top after everything (videos/images) has loaded
+window.addEventListener('load', () => window.scrollTo(0, 0));
